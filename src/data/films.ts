@@ -160,7 +160,14 @@ export const products: Record<string, FilmProduct> = {
   'spotlight-story': {
     name: 'Spotlight Story',
     description: 'An athlete or coach tells their own story. Documentary-style interviews and narration connect the highlights to the person behind them.',
-    examples: [],
+    examples: [
+      {
+        id: 'kalissa-spotlight-story',
+        title: 'Kalissa',
+        videoId: 'cfuOZRXh_Ms',
+        artwork: { src: '/media/kalissa-spotlight-story.webp', alt: 'Kalissa in her Spotlight Story thumbnail, with soccer scenes and Spotlight Story lettering.', width: 1200, height: 675 },
+      },
+    ],
   },
 };
 
