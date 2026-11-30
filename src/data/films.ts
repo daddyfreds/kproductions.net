@@ -159,6 +159,7 @@ export const products: Record<string, FilmProduct> = {
   },
   'spotlight-story': {
     name: 'Spotlight Story',
+    showAdditionalExamples: true,
     description: 'An athlete or coach tells their own story. Documentary-style interviews and narration connect the highlights to the person behind them.',
     examples: [
       {
@@ -166,6 +167,12 @@ export const products: Record<string, FilmProduct> = {
         title: 'Kalissa',
         videoId: 'cfuOZRXh_Ms',
         artwork: { src: '/media/kalissa-spotlight-story.webp', alt: 'Kalissa in her Spotlight Story thumbnail, with soccer scenes and Spotlight Story lettering.', width: 1200, height: 675 },
+      },
+      {
+        id: 'haley-spotlight-story',
+        title: 'Haley',
+        videoId: 'cWEqDhZoh8s',
+        artwork: { src: '/media/haley-spotlight-story.webp', alt: 'Haley holding a soccer ball in her goalkeeper kit, with Spotlight Story lettering.', width: 1200, height: 675 },
       },
     ],
   },
