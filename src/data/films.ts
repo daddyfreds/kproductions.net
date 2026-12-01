@@ -174,6 +174,12 @@ export const products: Record<string, FilmProduct> = {
         videoId: 'cWEqDhZoh8s',
         artwork: { src: '/media/haley-spotlight-story.webp', alt: 'Haley holding a soccer ball in her goalkeeper kit, with Spotlight Story lettering.', width: 1200, height: 675 },
       },
+      {
+        id: 'emma-spotlight-story',
+        title: 'Emma',
+        videoId: '4cb6c98CFqo',
+        artwork: { src: '/media/emma-spotlight-story.webp', alt: 'Emma smiling in her Spotlight Story thumbnail, with soccer scenes and Spotlight Story lettering.', width: 1200, height: 675 },
+      },
     ],
   },
 };
