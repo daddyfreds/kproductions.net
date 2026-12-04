@@ -180,6 +180,12 @@ export const products: Record<string, FilmProduct> = {
         videoId: '4cb6c98CFqo',
         artwork: { src: '/media/emma-spotlight-story.webp', alt: 'Emma smiling in her Spotlight Story thumbnail, with soccer scenes and Spotlight Story lettering.', width: 1200, height: 675 },
       },
+      {
+        id: 'aaron-spotlight-story',
+        title: 'Aaron',
+        videoId: '8gHvH0LHzjo',
+        artwork: { src: '/media/aaron-spotlight-story.webp', alt: 'Aaron in his Mansfield Hornets top, with Spotlight Story lettering and soccer scenes.', width: 1200, height: 675 },
+      },
     ],
   },
 };
